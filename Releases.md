@@ -17,4 +17,4 @@ Checklist before release
 * Go home page check favourites
 * If open entry with all data
 * If open city
-* 
+
